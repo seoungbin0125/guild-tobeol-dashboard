@@ -1,491 +1,5 @@
 [
   {
-    "date": "2026-10-03",
-    "guild": "반짝",
-    "sourceUrl": "https://mgf.gg/contents/guild_info.php?g_name=%EB%B0%98%EC%A7%9D",
-    "members": [
-      {
-        "nickname": "호얭",
-        "rank": 1,
-        "job": "아크메이지(썬,콜)",
-        "level": 127,
-        "powerValue": 18045900000000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "살치안창토시",
-        "rank": 2,
-        "job": "비숍",
-        "level": 126,
-        "powerValue": 12825400000000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "띠슝",
-        "rank": 3,
-        "job": "팔라딘",
-        "level": 123,
-        "powerValue": 4949300000000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "호애얭",
-        "rank": 4,
-        "job": "캡틴",
-        "level": 123,
-        "powerValue": 7173200000000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "느얭",
-        "rank": 5,
-        "job": "바이퍼",
-        "level": 123,
-        "powerValue": 6548400000000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "양산윈터노얭",
-        "rank": 6,
-        "job": "비숍",
-        "level": 122,
-        "powerValue": 5303100000000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "복씽",
-        "rank": 7,
-        "job": "섀도어",
-        "level": 122,
-        "powerValue": 4475800000000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "라온K",
-        "rank": 8,
-        "job": "섀도어",
-        "level": 123,
-        "powerValue": 3966300000000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "악느",
-        "rank": 9,
-        "job": "캡틴",
-        "level": 120,
-        "powerValue": 2197500000000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "봉지쑤시개",
-        "rank": 10,
-        "job": "캡틴",
-        "level": 121,
-        "powerValue": 4266200000000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "아몬드롱롱",
-        "rank": 11,
-        "job": "아크메이지(불,독)",
-        "level": 123,
-        "powerValue": 5927900000000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "족블리",
-        "rank": 12,
-        "job": "보우마스터",
-        "level": 120,
-        "powerValue": 2849500000000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "망동",
-        "rank": 13,
-        "job": "다크나이트",
-        "level": 120,
-        "powerValue": 2830600000000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "득규",
-        "rank": 14,
-        "job": "비숍",
-        "level": 120,
-        "powerValue": 2603300000000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "냥쭈꾸미",
-        "rank": 15,
-        "job": "섀도어",
-        "level": 119,
-        "powerValue": 1463300000000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "욱진3",
-        "rank": 16,
-        "job": "팔라딘",
-        "level": 119,
-        "powerValue": 1631100000000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "뽀찐만",
-        "rank": 17,
-        "job": "나이트로드",
-        "level": 117,
-        "powerValue": 1360400000000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "결하",
-        "rank": 18,
-        "job": "비숍",
-        "level": 119,
-        "powerValue": 1377200000000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "번갯불이콩에",
-        "rank": 19,
-        "job": "다크나이트",
-        "level": 119,
-        "powerValue": 1860300000000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "밍또기",
-        "rank": 20,
-        "job": "비숍",
-        "level": 119,
-        "powerValue": 1461000000000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "윤채림",
-        "rank": 21,
-        "job": "나이트로드",
-        "level": 118,
-        "powerValue": 1329500000000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "망찌1",
-        "rank": 22,
-        "job": "팔라딘",
-        "level": 118,
-        "powerValue": 1448600000000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "z도적s성현z",
-        "rank": 23,
-        "job": "나이트로드",
-        "level": 117,
-        "powerValue": 1188100000000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "사나이혁",
-        "rank": 24,
-        "job": "팔라딘",
-        "level": 117,
-        "powerValue": 1108600000000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "아추어",
-        "rank": 25,
-        "job": "신궁",
-        "level": 116,
-        "powerValue": 892880570000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "빨풍",
-        "rank": 26,
-        "job": "신궁",
-        "level": 117,
-        "powerValue": 1232100000000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "천화법화",
-        "rank": 27,
-        "job": "비숍",
-        "level": 116,
-        "powerValue": 969534630000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "으웩",
-        "rank": 28,
-        "job": "팔라딘",
-        "level": 117,
-        "powerValue": 956403430000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "승호숍",
-        "rank": 29,
-        "job": "비숍",
-        "level": 115,
-        "powerValue": 766572610000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "바개몬",
-        "rank": 30,
-        "job": "아크메이지(썬,콜)",
-        "level": 115,
-        "powerValue": 625216170000,
-        "tobeolValue": 0
-      }
-    ]
-  },
-  {
-    "date": "2026-10-03",
-    "guild": "풍년순대국밥",
-    "sourceUrl": "https://mgf.gg/contents/guild_info.php?g_name=%ED%92%8D%EB%85%84%EC%88%9C%EB%8C%80%EA%B5%AD%EB%B0%A5",
-    "members": [
-      {
-        "nickname": "이노티",
-        "rank": 1,
-        "job": "팔라딘",
-        "level": 116,
-        "powerValue": 932756250000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "서준대디07",
-        "rank": 2,
-        "job": "나이트로드",
-        "level": 115,
-        "powerValue": 1039900000000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "코푼",
-        "rank": 3,
-        "job": "비숍",
-        "level": 116,
-        "powerValue": 588000170000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "단소빌런",
-        "rank": 4,
-        "job": "보우마스터",
-        "level": 114,
-        "powerValue": 488124560000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "하깁s",
-        "rank": 5,
-        "job": "다크나이트",
-        "level": 115,
-        "powerValue": 535270440000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "머퓌",
-        "rank": 6,
-        "job": "팔라딘",
-        "level": 116,
-        "powerValue": 438533230000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "늙은마",
-        "rank": 7,
-        "job": "비숍",
-        "level": 114,
-        "powerValue": 363029740000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "비셀",
-        "rank": 8,
-        "job": "비숍",
-        "level": 115,
-        "powerValue": 388414740000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "보리쇼츄",
-        "rank": 9,
-        "job": "나이트로드",
-        "level": 114,
-        "powerValue": 416869990000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "처녀여신슬기",
-        "rank": 10,
-        "job": "비숍",
-        "level": 114,
-        "powerValue": 302754560000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "데치셈",
-        "rank": 11,
-        "job": "바이퍼",
-        "level": 113,
-        "powerValue": 535943710000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "쪼록",
-        "rank": 12,
-        "job": "섀도어",
-        "level": 114,
-        "powerValue": 257997470000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "랏뚜",
-        "rank": 13,
-        "job": "히어로",
-        "level": 113,
-        "powerValue": 350289810000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "뿌료",
-        "rank": 14,
-        "job": "비숍",
-        "level": 114,
-        "powerValue": 239378390000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "이지은선생님",
-        "rank": 15,
-        "job": "섀도어",
-        "level": 112,
-        "powerValue": 299910280000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "밍츄핑",
-        "rank": 16,
-        "job": "섀도어",
-        "level": 112,
-        "powerValue": 260700960000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "취침",
-        "rank": 17,
-        "job": "아크메이지(썬,콜)",
-        "level": 113,
-        "powerValue": 192943590000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "은디탁",
-        "rank": 18,
-        "job": "히어로",
-        "level": 113,
-        "powerValue": 232618030000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "갱미킴",
-        "rank": 19,
-        "job": "팔라딘",
-        "level": 113,
-        "powerValue": 230448620000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "윈썬콜",
-        "rank": 20,
-        "job": "아크메이지(썬,콜)",
-        "level": 112,
-        "powerValue": 199498220000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "그냐앙",
-        "rank": 21,
-        "job": "비숍",
-        "level": 112,
-        "powerValue": 180431800000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "로먕",
-        "rank": 22,
-        "job": "섀도어",
-        "level": 112,
-        "powerValue": 194977120000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "완팡",
-        "rank": 23,
-        "job": "보우마스터",
-        "level": 111,
-        "powerValue": 145718320000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "야제",
-        "rank": 24,
-        "job": "섀도어",
-        "level": 111,
-        "powerValue": 177356670000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "왕오이",
-        "rank": 25,
-        "job": "섀도어",
-        "level": 112,
-        "powerValue": 225881700000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "24YB",
-        "rank": 26,
-        "job": "보우마스터",
-        "level": 113,
-        "powerValue": 263480740000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "찌유하트뚜니",
-        "rank": 27,
-        "job": "비숍",
-        "level": 113,
-        "powerValue": 139843880000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "근카자",
-        "rank": 28,
-        "job": "섀도어",
-        "level": 111,
-        "powerValue": 144890660000,
-        "tobeolValue": 0
-      },
-      {
-        "nickname": "부라",
-        "rank": 29,
-        "job": "비숍",
-        "level": 111,
-        "powerValue": 175145820000,
-        "tobeolValue": 0
-      }
-    ]
-  },
-  {
     "date": "2026-10-04",
     "guild": "반짝",
     "sourceUrl": "https://mgf.gg/contents/guild_info.php?g_name=%EB%B0%98%EC%A7%9D",
@@ -28000,6 +27514,259 @@
   },
   {
     "date": "2026-12-01",
+    "guild": "풍년순대국밥",
+    "sourceUrl": "https://mgf.gg/contents/guild_info.php?g_name=%ED%92%8D%EB%85%84%EC%88%9C%EB%8C%80%EA%B5%AD%EB%B0%A5",
+    "members": []
+  },
+  {
+    "date": "2026-12-02",
+    "guild": "반짝",
+    "sourceUrl": "https://mgf.gg/contents/guild_info.php?g_name=%EB%B0%98%EC%A7%9D",
+    "members": [
+      {
+        "nickname": "호얭",
+        "rank": 1,
+        "job": "아크메이지(썬,콜)",
+        "level": 131,
+        "powerValue": 65901400000000,
+        "tobeolValue": 0
+      },
+      {
+        "nickname": "살치안창토시",
+        "rank": 2,
+        "job": "아크메이지(불,독)",
+        "level": 130,
+        "powerValue": 47805200000000,
+        "tobeolValue": 0
+      },
+      {
+        "nickname": "느얭",
+        "rank": 3,
+        "job": "팔라딘",
+        "level": 127,
+        "powerValue": 18071700000000,
+        "tobeolValue": 0
+      },
+      {
+        "nickname": "호애얭",
+        "rank": 4,
+        "job": "캡틴",
+        "level": 127,
+        "powerValue": 23961200000000,
+        "tobeolValue": 0
+      },
+      {
+        "nickname": "띠슝",
+        "rank": 5,
+        "job": "히어로",
+        "level": 127,
+        "powerValue": 14081400000000,
+        "tobeolValue": 0
+      },
+      {
+        "nickname": "양산윈터노얭",
+        "rank": 6,
+        "job": "비숍",
+        "level": 126,
+        "powerValue": 11124500000000,
+        "tobeolValue": 0
+      },
+      {
+        "nickname": "봉지쑤시개",
+        "rank": 7,
+        "job": "보우마스터",
+        "level": 125,
+        "powerValue": 13132800000000,
+        "tobeolValue": 0
+      },
+      {
+        "nickname": "복씽",
+        "rank": 8,
+        "job": "섀도어",
+        "level": 125,
+        "powerValue": 7293400000000,
+        "tobeolValue": 0
+      },
+      {
+        "nickname": "아몬드롱롱",
+        "rank": 9,
+        "job": "아크메이지(불,독)",
+        "level": 126,
+        "powerValue": 14210800000000,
+        "tobeolValue": 0
+      },
+      {
+        "nickname": "족블리",
+        "rank": 10,
+        "job": "보우마스터",
+        "level": 123,
+        "powerValue": 7225900000000,
+        "tobeolValue": 0
+      },
+      {
+        "nickname": "결하",
+        "rank": 11,
+        "job": "비숍",
+        "level": 124,
+        "powerValue": 5668100000000,
+        "tobeolValue": 0
+      },
+      {
+        "nickname": "악느",
+        "rank": 12,
+        "job": "나이트워커",
+        "level": 123,
+        "powerValue": 4753600000000,
+        "tobeolValue": 0
+      },
+      {
+        "nickname": "득규",
+        "rank": 13,
+        "job": "비숍",
+        "level": 124,
+        "powerValue": 8728200000000,
+        "tobeolValue": 0
+      },
+      {
+        "nickname": "망동",
+        "rank": 14,
+        "job": "다크나이트",
+        "level": 124,
+        "powerValue": 9301300000000,
+        "tobeolValue": 0
+      },
+      {
+        "nickname": "욱진3",
+        "rank": 15,
+        "job": "팔라딘",
+        "level": 123,
+        "powerValue": 6216500000000,
+        "tobeolValue": 0
+      },
+      {
+        "nickname": "라온K",
+        "rank": 16,
+        "job": "섀도어",
+        "level": 124,
+        "powerValue": 2202800000000,
+        "tobeolValue": 0
+      },
+      {
+        "nickname": "냥쭈꾸미",
+        "rank": 17,
+        "job": "나이트워커",
+        "level": 122,
+        "powerValue": 3884100000000,
+        "tobeolValue": 0
+      },
+      {
+        "nickname": "빨풍",
+        "rank": 18,
+        "job": "신궁",
+        "level": 122,
+        "powerValue": 4258400000000,
+        "tobeolValue": 0
+      },
+      {
+        "nickname": "z도적s성현z",
+        "rank": 19,
+        "job": "나이트로드",
+        "level": 121,
+        "powerValue": 3358200000000,
+        "tobeolValue": 0
+      },
+      {
+        "nickname": "망찌1",
+        "rank": 20,
+        "job": "팔라딘",
+        "level": 122,
+        "powerValue": 3918900000000,
+        "tobeolValue": 0
+      },
+      {
+        "nickname": "윤채림",
+        "rank": 21,
+        "job": "나이트워커",
+        "level": 122,
+        "powerValue": 3701200000000,
+        "tobeolValue": 0
+      },
+      {
+        "nickname": "사나이혁",
+        "rank": 22,
+        "job": "팔라딘",
+        "level": 121,
+        "powerValue": 2985000000000,
+        "tobeolValue": 0
+      },
+      {
+        "nickname": "뽀또호얭",
+        "rank": 23,
+        "job": "나이트로드",
+        "level": 121,
+        "powerValue": 3240100000000,
+        "tobeolValue": 0
+      },
+      {
+        "nickname": "천화법화",
+        "rank": 24,
+        "job": "비숍",
+        "level": 120,
+        "powerValue": 2016600000000,
+        "tobeolValue": 0
+      },
+      {
+        "nickname": "혈수녀",
+        "rank": 25,
+        "job": "비숍",
+        "level": 120,
+        "powerValue": 2459800000000,
+        "tobeolValue": 0
+      },
+      {
+        "nickname": "서준대디07",
+        "rank": 26,
+        "job": "나이트로드",
+        "level": 120,
+        "powerValue": 2263400000000,
+        "tobeolValue": 0
+      },
+      {
+        "nickname": "으웩",
+        "rank": 27,
+        "job": "팔라딘",
+        "level": 121,
+        "powerValue": 1903100000000,
+        "tobeolValue": 0
+      },
+      {
+        "nickname": "수텍",
+        "rank": 28,
+        "job": "다크나이트",
+        "level": 120,
+        "powerValue": 2468700000000,
+        "tobeolValue": 0
+      },
+      {
+        "nickname": "보리쇼츄",
+        "rank": 29,
+        "job": "나이트워커",
+        "level": 118,
+        "powerValue": 1368600000000,
+        "tobeolValue": 0
+      },
+      {
+        "nickname": "찌유하트뚜니",
+        "rank": 30,
+        "job": "비숍",
+        "level": 116,
+        "powerValue": 439178700000,
+        "tobeolValue": 0
+      }
+    ]
+  },
+  {
+    "date": "2026-12-02",
     "guild": "풍년순대국밥",
     "sourceUrl": "https://mgf.gg/contents/guild_info.php?g_name=%ED%92%8D%EB%85%84%EC%88%9C%EB%8C%80%EA%B5%AD%EB%B0%A5",
     "members": []
